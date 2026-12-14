@@ -1,6 +1,6 @@
 # Desglose de pago para una tienda de abarrotes
 
-Abre la [página inicial](html/index.html) en el navegador. El menú permite abrir el **ejercicio 1**, sobre el desglose de una compra, y el **ejercicio 2**, sobre los [días de un mes](ejercicio-2.md). Puedes regresar con **Todos los ejercicios**. El ejercicio 3 figura como pendiente. El proyecto funciona localmente con HTML, CSS y JavaScript, sin instalar dependencias.
+Abre la [página inicial](html/index.html) en el navegador. El menú permite abrir el **ejercicio 1**, sobre el desglose de una compra, el **ejercicio 2**, sobre los [días de un mes](ejercicio-2.md), y el **ejercicio 3**, sobre [el mayor de tres números](ejercicio-3.md). Puedes regresar con **Todos los ejercicios**. El proyecto funciona localmente con HTML, CSS y JavaScript, sin instalar dependencias.
 
 ## Organización del proyecto
 
@@ -88,7 +88,7 @@ Se usó un precio unitario de $ 1.000,00 para comprobar ambos lados de cada camb
 
 ### Menú inicial
 
-![Menú con los ejercicios 1 y 2 disponibles y el ejercicio 3 pendiente](capturas/00-menu.png)
+![Menú con los tres ejercicios disponibles](capturas/00-menu.png)
 
 ### Formulario del ejercicio 1
 

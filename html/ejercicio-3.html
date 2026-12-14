@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>El mayor de tres números | Ejercicio 3</title>
+  <link rel="stylesheet" href="../css/estilos.css">
+  <script src="../javascript/ejercicio-3.js" defer></script>
+</head>
+<body>
+  <nav class="navegacion" aria-label="Principal">
+    <a href="index.html">← Todos los ejercicios</a>
+  </nav>
+  <main>
+    <header>
+      <p class="tienda">Ejercicio 3</p>
+      <h1>El mayor de tres números</h1>
+      <p>Ingresa tres números enteros positivos para comparar sus valores.</p>
+    </header>
+    <div class="columnas">
+      <section class="panel" aria-labelledby="datos">
+        <h2 id="datos">Números para comparar</h2>
+        <form id="comparacion">
+          <label for="primero">Primer número</label>
+          <input id="primero" type="number" min="1" max="9007199254740991" step="1" required>
+          <label for="segundo">Segundo número</label>
+          <input id="segundo" type="number" min="1" max="9007199254740991" step="1" required>
+          <label for="tercero">Tercer número</label>
+          <input id="tercero" type="number" min="1" max="9007199254740991" step="1" required>
+          <button type="submit">Encontrar el mayor</button>
+        </form>
+      </section>
+      <section class="panel resumen" aria-labelledby="titulo-resultado">
+        <h2 id="titulo-resultado">Resultado</h2>
+        <p id="resultado" class="resultado-texto" aria-live="polite">—</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

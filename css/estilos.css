@@ -81,9 +81,7 @@ dd { font-weight: 750; font-variant-numeric: tabular-nums; }
   text-underline-offset: 4px;
 }
 .tarjeta a:hover { color: #172e27; }
-.tarjeta.pendiente { background: transparent; }
-
-.resultado-calendario {
+.resultado-texto {
   margin: 0;
   color: #fbe2a3;
   font-size: 1.55rem;
