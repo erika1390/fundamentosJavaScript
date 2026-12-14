@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Días de un mes | Ejercicio 2</title>
+  <link rel="stylesheet" href="../css/estilos.css">
+  <script src="../javascript/ejercicio-2.js" defer></script>
+</head>
+<body>
+  <nav class="navegacion" aria-label="Principal">
+    <a href="index.html">← Todos los ejercicios</a>
+  </nav>
+  <main>
+    <header>
+      <p class="tienda">Ejercicio 2</p>
+      <h1>Días de un mes</h1>
+      <p>Ingresa el número del mes y el año para consultar el calendario.</p>
+    </header>
+    <div class="columnas">
+      <section class="panel" aria-labelledby="datos">
+        <h2 id="datos">Datos de la consulta</h2>
+        <form id="consulta-mes">
+          <label for="mes">Mes (1 a 12)</label>
+          <input id="mes" type="number" min="1" max="12" step="1" required>
+          <label for="anio">Año</label>
+          <input id="anio" type="number" min="1" max="9007199254740991" step="1" required>
+          <button type="submit">Consultar días</button>
+        </form>
+      </section>
+      <section class="panel resumen" aria-labelledby="titulo-resultado">
+        <h2 id="titulo-resultado">Resultado</h2>
+        <p id="resultado" class="resultado-calendario" aria-live="polite">—</p>
+      </section>
+    </div>
+  </main>
+</body>
+</html>

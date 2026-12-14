@@ -83,6 +83,13 @@ dd { font-weight: 750; font-variant-numeric: tabular-nums; }
 .tarjeta a:hover { color: #172e27; }
 .tarjeta.pendiente { background: transparent; }
 
+.resultado-calendario {
+  margin: 0;
+  color: #fbe2a3;
+  font-size: 1.55rem;
+  font-weight: 750;
+}
+
 @media (max-width: 700px) {
   .catalogo { grid-template-columns: 1fr; }
   .tarjeta { min-height: 0; }
