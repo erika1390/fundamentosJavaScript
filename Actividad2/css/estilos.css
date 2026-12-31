@@ -1,0 +1,111 @@
+:root {
+  color-scheme: light;
+  font-family: system-ui, sans-serif;
+  color: #172e27;
+  background: #f4f2e9;
+}
+
+* { box-sizing: border-box; }
+body { margin: 0; }
+main { width: min(100% - 36px, 980px); margin: 56px auto; }
+header { margin-bottom: 30px; }
+header p { color: #4c6057; margin: 12px 0 0; }
+h1 { margin: 7px 0 0; font: 700 clamp(2.2rem, 6vw, 3.9rem)/1.06 Georgia, serif; }
+h2 { margin: 0 0 16px; font-size: 1.15rem; }
+section + section { margin-top: 30px; }
+a { color: #21644f; text-underline-offset: 4px; }
+
+.catalogo {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.tarjeta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  min-height: 174px;
+  padding: 22px;
+  border: 1px solid #dbdfd2;
+  border-radius: 16px;
+  background: #fffefa;
+}
+
+.tarjeta h3 { margin: 0; font-size: 1.15rem; }
+.boton {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  margin-top: auto;
+  padding: 8px 12px;
+  border-radius: 8px;
+  background: #22634e;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.boton:hover { background: #184a3a; }
+:focus-visible { outline: 3px solid #bf752d; outline-offset: 3px; }
+
+@media (max-width: 700px) {
+  main { margin: 30px auto; }
+  .catalogo { grid-template-columns: 1fr; }
+  .tarjeta { min-height: 0; }
+}
+.ejercicio {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 20rem), 1fr));
+  gap: 20px;
+}
+
+.ejercicio .panel {
+  margin: 0;
+  min-width: 0;
+  padding: 25px;
+  border: 1px solid #dbdfd2;
+  border-radius: 16px;
+  background: #fffefa;
+}
+
+.ejercicio label { font-weight: 700; }
+
+.ejercicio input {
+  display: block;
+  width: 100%;
+  margin: 10px 0 14px;
+  padding: 10px 12px;
+  border: 1px solid #85968b;
+  border-radius: 8px;
+  font: inherit;
+}
+
+#formato { margin: 6px 0 0; }
+#error-arreglo { color: #982c20; }
+.ejercicio button { border: 0; font: inherit; font-weight: 700; cursor: pointer; }
+
+.ejercicio .panel-resultados {
+  background: #173c31;
+  color: #fffefa;
+}
+
+.panel-resultados dl { margin: 0; }
+
+.panel-resultados dl > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 12px 0;
+  border-bottom: 1px solid #58776b;
+}
+
+.panel-resultados dd {
+  margin: 0;
+  color: #fbe2a3;
+  font-weight: 700;
+}

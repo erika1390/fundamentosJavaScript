@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ejercicio 1 — Mayor, menor y promedio</title>
+  <link rel="stylesheet" href="../css/estilos.css">
+  <script src="../javascript/arreglos-1.js" defer></script>
+</head>
+<body>
+  <main>
+    <header>
+      <a href="index.html#arreglos">← Volver al menú</a>
+      <h1>Mayor, menor y promedio</h1>
+      <p>Actividad 2 · Ejercicio 1</p>
+      <p><a href="../ejercicio-1.md">Ver documentación del ejercicio</a></p>
+    </header>
+    <div class="ejercicio">
+      <section class="panel" aria-labelledby="datos">
+        <h2 id="datos">Arreglo de números enteros</h2>
+        <form id="formulario" novalidate>
+          <label for="arreglo">Números enteros</label>
+          <p id="formato">Sepáralos con comas. Ejemplo: 18, -7, 12, 4.</p>
+          <input id="arreglo" type="text" aria-describedby="formato error-arreglo" required>
+          <p id="error-arreglo" role="alert" hidden></p>
+        <button class="boton" id="calcular" type="submit">Calcular resultados</button>
+        </form>
+      </section>
+      <section class="panel panel-resultados" aria-labelledby="resultados">
+        <h2 id="resultados">Resultados</h2>
+        <div aria-live="polite">
+          <p id="estado">Pulsa «Calcular resultados» para recorrer el arreglo.</p>
+          <dl id="estadisticas" hidden>
+            <div><dt>Mayor</dt><dd id="mayor"></dd></div>
+            <div><dt>Menor</dt><dd id="menor"></dd></div>
+            <div><dt>Promedio</dt><dd id="promedio"></dd></div>
+          </dl>
+        </div>
+      </section>
+    </div>
+  </main>
+</body>
+</html>
