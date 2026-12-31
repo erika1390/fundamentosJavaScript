@@ -3,14 +3,40 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ejercicio 3 — Combinar dos arreglos en orden ascendente</title>
+  <title>Ejercicio 3 — Combinar y ordenar arreglos</title>
   <link rel="stylesheet" href="../css/estilos.css">
+  <script src="../javascript/arreglos-3.js" defer></script>
 </head>
 <body>
   <main>
-    <a href="index.html#arreglos">Volver al menú</a>
-    <h1>Ejercicio 3 — Combinar dos arreglos en orden ascendente</h1>
-    <p>Pendiente de desarrollo.</p>
+    <header>
+      <a href="index.html#arreglos">← Volver al menú</a>
+      <h1>Combinar y ordenar arreglos</h1>
+      <p>Actividad 2 · Ejercicio 3</p>
+      <p><a href="../ejercicio-3.md">Ver documentación del ejercicio</a></p>
+    </header>
+    <div class="ejercicio">
+      <section class="panel" aria-labelledby="datos">
+        <h2 id="datos">Arreglos de números enteros</h2>
+        <form id="formulario" novalidate>
+          <p id="formato">Escribe los enteros de cada arreglo separados por comas.</p>
+          <label for="primer-arreglo">Primer arreglo</label>
+          <input id="primer-arreglo" type="text" aria-describedby="formato error-primero" placeholder="8, -2, 4, 8" required>
+          <p class="error-arreglo" id="error-primero" role="alert" hidden></p>
+          <label for="segundo-arreglo">Segundo arreglo</label>
+          <input id="segundo-arreglo" type="text" aria-describedby="formato error-segundo" placeholder="5, 0, -2" required>
+          <p class="error-arreglo" id="error-segundo" role="alert" hidden></p>
+          <button class="boton" type="submit">Combinar y ordenar</button>
+        </form>
+      </section>
+      <section class="panel panel-resultados" aria-labelledby="resultados">
+        <h2 id="resultados">Arreglo en orden ascendente</h2>
+        <div aria-live="polite">
+          <p id="estado">Ingresa los dos arreglos para ver el resultado.</p>
+          <p id="resultado" class="resultado-arreglo" hidden></p>
+        </div>
+      </section>
+    </div>
   </main>
 </body>
 </html>

@@ -86,7 +86,7 @@ a { color: #21644f; text-underline-offset: 4px; }
 }
 
 #formato { margin: 6px 0 0; }
-#error-arreglo { color: #982c20; }
+#error-arreglo, .error-arreglo { color: #982c20; }
 .ejercicio button { border: 0; font: inherit; font-weight: 700; cursor: pointer; }
 
 .ejercicio .panel-resultados {
@@ -108,4 +108,11 @@ a { color: #21644f; text-underline-offset: 4px; }
   margin: 0;
   color: #fbe2a3;
   font-weight: 700;
+}
+
+.resultado-arreglo {
+  color: #fbe2a3;
+  font-size: 1.2rem;
+  font-weight: 700;
+  overflow-wrap: anywhere;
 }
