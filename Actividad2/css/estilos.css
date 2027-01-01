@@ -133,3 +133,22 @@ a { color: #21644f; text-underline-offset: 4px; }
   width: max-content;
 }
 .cuadricula-matriz input { margin: 0; }
+
+.tarjeta button.boton {
+  border: 0;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.tarjeta button.boton:disabled { opacity: .65; cursor: wait; }
+.respuesta-json {
+  align-self: stretch;
+  margin: 0;
+  padding: 16px;
+  overflow-wrap: anywhere;
+  white-space: pre-wrap;
+  border-radius: 8px;
+  background: #173c31;
+  color: #fffefa;
+}
