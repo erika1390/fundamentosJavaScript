@@ -3,14 +3,28 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ejercicio 3 — Valores del registro con promesas</title>
+  <title>API de GitHub — Valores del registro con promesas</title>
   <link rel="stylesheet" href="../css/estilos.css">
+  <script src="../javascript/api-3.js" defer></script>
 </head>
 <body>
   <main>
-    <a href="index.html#api">Volver al menú</a>
-    <h1>Ejercicio 3 — Valores del registro con promesas</h1>
-    <p>Pendiente de desarrollo.</p>
+    <header>
+      <a href="index.html#api">← Volver al menú</a>
+      <h1>Valores del registro con promesas</h1>
+      <p>Actividad 2 · API de GitHub · Ejercicio 3</p>
+      <p><a href="../api-3.md">Ver documentación del ejercicio</a></p>
+    </header>
+    <section class="tarjeta" aria-labelledby="consulta">
+      <h2 id="consulta">Consultar usuario</h2>
+      <p><code>GET https://api.github.com/users/1</code></p>
+      <button class="boton" id="consultar" type="button">Consultar valores</button>
+    </section>
+    <section class="tarjeta" aria-labelledby="respuesta">
+      <h2 id="respuesta">Valores devueltos por GitHub</h2>
+      <p id="estado" role="status">Pulsa «Consultar valores» para enviar la solicitud.</p>
+      <pre class="respuesta-json" id="valores" hidden></pre>
+    </section>
   </main>
 </body>
 </html>
