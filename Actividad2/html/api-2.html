@@ -3,14 +3,28 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ejercicio 2 — Claves del registro con fetch</title>
+  <title>API de GitHub — Claves del registro con fetch</title>
   <link rel="stylesheet" href="../css/estilos.css">
+  <script src="../javascript/api-2.js" defer></script>
 </head>
 <body>
   <main>
-    <a href="index.html#api">Volver al menú</a>
-    <h1>Ejercicio 2 — Claves del registro con fetch</h1>
-    <p>Pendiente de desarrollo.</p>
+    <header>
+      <a href="index.html#api">← Volver al menú</a>
+      <h1>Claves del registro con fetch</h1>
+      <p>Actividad 2 · API de GitHub · Ejercicio 2</p>
+      <p><a href="../api-2.md">Ver documentación del ejercicio</a></p>
+    </header>
+    <section class="tarjeta" aria-labelledby="consulta">
+      <h2 id="consulta">Consultar usuario</h2>
+      <p><code>GET https://api.github.com/users/1</code></p>
+      <button class="boton" id="consultar" type="button">Consultar claves</button>
+    </section>
+    <section class="tarjeta" aria-labelledby="respuesta">
+      <h2 id="respuesta">Claves devueltas por GitHub</h2>
+      <p id="estado" role="status">Pulsa «Consultar claves» para enviar la solicitud.</p>
+      <pre class="respuesta-json" id="claves" hidden></pre>
+    </section>
   </main>
 </body>
 </html>
