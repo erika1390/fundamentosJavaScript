@@ -3,14 +3,28 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ejercicio 4 — Cantidad de usuarios con async/await</title>
+  <title>API de GitHub — Cantidad de usuarios con async/await</title>
   <link rel="stylesheet" href="../css/estilos.css">
+  <script src="../javascript/api-4.js" defer></script>
 </head>
 <body>
   <main>
-    <a href="index.html#api">Volver al menú</a>
-    <h1>Ejercicio 4 — Cantidad de usuarios con async/await</h1>
-    <p>Pendiente de desarrollo.</p>
+    <header>
+      <a href="index.html#api">← Volver al menú</a>
+      <h1>Cantidad de usuarios con async/await</h1>
+      <p>Actividad 2 · API de GitHub · Ejercicio 4</p>
+      <p><a href="../api-4.md">Ver documentación del ejercicio</a></p>
+    </header>
+    <section class="tarjeta" aria-labelledby="consulta">
+      <h2 id="consulta">Consultar usuarios</h2>
+      <p><code>GET https://api.github.com/users</code></p>
+      <button class="boton" id="consultar" type="button">Consultar cantidad</button>
+    </section>
+    <section class="tarjeta" aria-labelledby="respuesta">
+      <h2 id="respuesta">Número de registros</h2>
+      <p id="estado" role="status">Pulsa «Consultar cantidad» para enviar la solicitud.</p>
+      <output class="respuesta-json" id="cantidad" aria-label="Número de registros" hidden></output>
+    </section>
   </main>
 </body>
 </html>
