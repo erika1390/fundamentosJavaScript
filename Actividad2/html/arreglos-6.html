@@ -5,12 +5,45 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ejercicio 6 — Diagonal principal de una matriz</title>
   <link rel="stylesheet" href="../css/estilos.css">
+  <script src="../javascript/arreglos-6.js" defer></script>
 </head>
 <body>
   <main>
-    <a href="index.html#arreglos">Volver al menú</a>
-    <h1>Ejercicio 6 — Diagonal principal de una matriz</h1>
-    <p>Pendiente de desarrollo.</p>
+    <header>
+      <a href="index.html#arreglos">← Volver al menú</a>
+      <h1>Diagonal principal de una matriz</h1>
+      <p>Actividad 2 · Ejercicio 6</p>
+      <p><a href="../ejercicio-6.md">Ver documentación del ejercicio</a></p>
+    </header>
+    <div class="ejercicio">
+      <section class="panel" aria-labelledby="datos">
+        <h2 id="datos">Matriz cuadrada</h2>
+        <form id="tamano-form" novalidate>
+          <label for="tamano">Tamaño de la matriz</label>
+          <p id="formato">Elige un número impar de 1 a 25. Se usará para las filas y las columnas.</p>
+          <input id="tamano" type="number" min="1" max="25" step="2" aria-describedby="formato error-tamano" required>
+          <p class="error-arreglo" id="error-tamano" role="alert" hidden></p>
+          <button class="boton" type="submit">Generar matriz</button>
+        </form>
+        <form id="formulario" novalidate hidden>
+          <fieldset>
+            <legend id="dimension"></legend>
+            <div class="contenedor-matriz">
+              <div id="matriz" class="cuadricula-matriz"></div>
+            </div>
+          </fieldset>
+          <p class="error-arreglo" id="error-matriz" role="alert" hidden></p>
+          <button class="boton" type="submit">Extraer diagonal</button>
+        </form>
+      </section>
+      <section class="panel panel-resultados" aria-labelledby="resultados">
+        <h2 id="resultados">Diagonal principal</h2>
+        <div aria-live="polite">
+          <p id="estado">Genera la matriz para ingresar sus valores.</p>
+          <p id="resultado" class="resultado-arreglo" hidden></p>
+        </div>
+      </section>
+    </div>
   </main>
 </body>
 </html>

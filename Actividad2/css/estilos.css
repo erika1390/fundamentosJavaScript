@@ -116,3 +116,20 @@ a { color: #21644f; text-underline-offset: 4px; }
   font-weight: 700;
   overflow-wrap: anywhere;
 }
+
+#formulario:has(.cuadricula-matriz) { margin-top: 20px; }
+#formulario:has(.cuadricula-matriz) fieldset {
+  min-width: 0;
+  margin: 0 0 12px;
+  padding: 0;
+  border: 0;
+}
+#dimension { font-weight: 700; }
+.contenedor-matriz { overflow-x: auto; padding: 6px; }
+.cuadricula-matriz {
+  display: grid;
+  grid-template-columns: repeat(var(--columnas), 5rem);
+  gap: 8px;
+  width: max-content;
+}
+.cuadricula-matriz input { margin: 0; }
