@@ -5,12 +5,35 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Ejercicio 4 — Moda de un arreglo</title>
   <link rel="stylesheet" href="../css/estilos.css">
+  <script src="../javascript/arreglos-4.js" defer></script>
 </head>
 <body>
   <main>
-    <a href="index.html#arreglos">Volver al menú</a>
-    <h1>Ejercicio 4 — Moda de un arreglo</h1>
-    <p>Pendiente de desarrollo.</p>
+    <header>
+      <a href="index.html#arreglos">← Volver al menú</a>
+      <h1>Moda de un arreglo</h1>
+      <p>Actividad 2 · Ejercicio 4</p>
+      <p><a href="../ejercicio-4.md">Ver documentación del ejercicio</a></p>
+    </header>
+    <div class="ejercicio">
+      <section class="panel" aria-labelledby="datos">
+        <h2 id="datos">Arreglo de números enteros</h2>
+        <form id="formulario" novalidate>
+          <label for="arreglo">Números enteros</label>
+          <p id="formato">Sepáralos con comas. Ejemplo: 4, -2, 4, 7, 4, -2.</p>
+          <input id="arreglo" type="text" aria-describedby="formato error-arreglo" required>
+          <p id="error-arreglo" role="alert" hidden></p>
+          <button class="boton" type="submit">Calcular moda</button>
+        </form>
+      </section>
+      <section class="panel panel-resultados" aria-labelledby="resultados">
+        <h2 id="resultados">Moda y frecuencia</h2>
+        <div aria-live="polite">
+          <p id="estado">Ingresa el arreglo para calcular la moda.</p>
+          <p id="moda" class="resultado-arreglo" hidden></p>
+        </div>
+      </section>
+    </div>
   </main>
 </body>
 </html>
