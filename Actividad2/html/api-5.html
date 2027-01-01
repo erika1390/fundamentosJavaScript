@@ -3,14 +3,33 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Ejercicio 5 — Búsqueda de un usuario por nombre de acceso</title>
+  <title>API de GitHub — Buscar usuario por login</title>
   <link rel="stylesheet" href="../css/estilos.css">
+  <script src="../javascript/api-5.js" defer></script>
 </head>
 <body>
   <main>
-    <a href="index.html#api">Volver al menú</a>
-    <h1>Ejercicio 5 — Búsqueda de un usuario por nombre de acceso</h1>
-    <p>Pendiente de desarrollo.</p>
+    <header>
+      <a href="index.html#api">← Volver al menú</a>
+      <h1>Buscar usuario por login</h1>
+      <p>Actividad 2 · API de GitHub · Ejercicio 5</p>
+      <p><a href="../api-5.md">Ver documentación del ejercicio</a></p>
+    </header>
+    <section class="tarjeta" aria-labelledby="consulta">
+      <h2 id="consulta">Buscar usuario</h2>
+      <form id="busqueda" class="ejercicio" novalidate>
+        <div>
+          <label for="login">Login de GitHub</label>
+          <input id="login" type="text" placeholder="mojodna" spellcheck="false" required aria-describedby="estado">
+          <button class="boton" id="consultar" type="submit">Buscar usuario</button>
+        </div>
+      </form>
+    </section>
+    <section class="tarjeta" aria-labelledby="respuesta">
+      <h2 id="respuesta">Valores devueltos por GitHub</h2>
+      <p id="estado" role="status">Escribe un login para consultar GitHub.</p>
+      <pre class="respuesta-json" id="valores" hidden></pre>
+    </section>
   </main>
 </body>
 </html>
